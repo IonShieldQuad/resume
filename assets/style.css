@@ -112,7 +112,7 @@ h1, h2, h3 {
   position: relative;
   z-index: 2;
 }
-.hex-sm { width: 30.0222px; height: 26px; font-size: 11px; }
+.hex-sm { width: 30.0222px; height: 26px; font-size: 12px; }
 .hex-md { width: 62.3538px; height: 54px; font-size: 15px; }
 .hex-lg {
   width: 83.1384px; height: 72px; font-size: 27px;
@@ -152,7 +152,7 @@ h1, h2, h3 {
   align-items: center;
   gap: 7px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 1px;
   color: var(--c-mint);
 }
@@ -279,7 +279,7 @@ main {
   align-items: center;
   gap: 7px;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.25;
   letter-spacing: 1.2px;
   padding: 6px 10px 5px;
@@ -366,9 +366,9 @@ main {
   display: inline-flex;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1;
-  letter-spacing: 2px;
+  letter-spacing: 1.6px;
   color: var(--c-cyan);
   padding: 4px 7px;
   margin-right: 9px;
@@ -383,8 +383,8 @@ main {
 .sblock h3 {
   font-family: var(--font-mono);
   font-weight: 500;
-  font-size: 11px;
-  letter-spacing: 2.4px;
+  font-size: 12px;
+  letter-spacing: 2px;
   text-transform: uppercase;
   color: var(--c-blue);
   margin: 0 0 8px;
@@ -492,9 +492,9 @@ main {
   display: inline-flex;
   align-items: center;
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.2;
-  letter-spacing: 1.6px;
+  letter-spacing: 1.1px;
   padding: 4px 8px 3px;
   border: 1px solid;
   border-radius: 2px;
@@ -605,8 +605,8 @@ main {
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 8px 20px;
-  font-size: 11px;
-  letter-spacing: 1.6px;
+  font-size: 12px;
+  letter-spacing: 1.3px;
   color: var(--dim);
   padding: 22px 6px 0;
   border-top: 1px solid var(--line-2);
@@ -711,4 +711,45 @@ main {
   .foot { border-top: 1px solid #bbb; color: #555; }
   .lang-btn, .icon-btn { display: none !important; }
   .grid-list, .stack-grid { break-inside: auto; }
+}
+
+/* ------------------------------------------------------------
+   Added with the 2026-10 positioning pass:
+   .tag.priv  — a "no public link" badge (private/NDA/not deployed)
+   .livelinks — compact strip of openable links in the hero
+   ------------------------------------------------------------ */
+
+.tag.priv {
+  color: var(--muted);
+  border-color: rgba(142, 163, 196, .38);
+}
+.tag.priv::before { content: "\25A0"; opacity: .55; margin-right: 5px; }
+
+.highlight + .highlight { margin-top: 10px; }
+
+.livelinks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 14px;
+  margin: 14px 0 0;
+  font-size: 13px;
+  letter-spacing: .05em;
+}
+.livelinks .lbl { color: var(--dim); }
+.livelinks a {
+  color: var(--c-mint);
+  border-bottom: 1px solid rgba(67, 255, 180, .28);
+  padding-bottom: 1px;
+}
+.livelinks a:hover { color: var(--c-cyan); border-bottom-color: var(--c-cyan); }
+
+.grid-list a { border-bottom: 1px solid rgba(55, 215, 255, .3); }
+.proj-body p a { border-bottom: 1px solid rgba(55, 215, 255, .3); }
+.sblock p strong { color: var(--text); }
+
+@media print {
+  .tag.priv { color: #444 !important; border-color: #999 !important; }
+  .livelinks a { color: #0b5aa8 !important; border-bottom: none !important; }
+  .grid-list a, .proj-body p a { color: #0b5aa8 !important; border-bottom: none !important; }
 }

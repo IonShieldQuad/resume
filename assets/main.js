@@ -5,8 +5,8 @@
   root.classList.add("js");
 
   var TITLES = {
-    en: "Lily Grinina — Backend Developer · AI Practitioner",
-    ru: "Лилия Гринина — Backend-разработчик · AI Practitioner"
+    en: "Lily Grinina — AI-first Developer · AI Agents & Automation",
+    ru: "Лилия Гринина — AI-first разработчик · ИИ-агенты и автоматизация"
   };
 
   var UI_TEXT = {
