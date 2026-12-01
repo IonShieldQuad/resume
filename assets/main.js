@@ -47,6 +47,18 @@
     }
     if (TITLES[lang]) document.title = TITLES[lang];
     root.lang = lang;
+    // the portfolio beside this resume takes ?lang= too: a cross-link should land
+    // in the language the reader is already in, not in their browser's
+    var xlinks = document.querySelectorAll(
+      'a[href^="https://ionshieldquad.github.io/msbinarylily"]'
+    );
+    for (var x = 0; x < xlinks.length; x++) {
+      var raw = xlinks[x].getAttribute("href");
+      var cut = raw.indexOf("#");
+      var hash = cut >= 0 ? raw.slice(cut) : "";
+      var bare = cut >= 0 ? raw.slice(0, cut) : raw;
+      xlinks[x].setAttribute("href", bare.split("?")[0] + "?lang=" + lang + hash);
+    }
     if (persist) {
       try { localStorage.setItem("resume-lang", lang); } catch (e) {}
     }
