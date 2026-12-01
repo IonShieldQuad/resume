@@ -25,7 +25,7 @@
   );
   var printBtn = document.getElementById("print-btn");
 
-  function applyLang(lang) {
+  function applyLang(lang, persist) {
     var blocks = document.querySelectorAll(".lang");
     for (var i = 0; i < blocks.length; i++) {
       var on = blocks[i].getAttribute("data-lang") === lang;
@@ -47,16 +47,37 @@
     }
     if (TITLES[lang]) document.title = TITLES[lang];
     root.lang = lang;
-    try { localStorage.setItem("resume-lang", lang); } catch (e) {}
+    if (persist) {
+      try { localStorage.setItem("resume-lang", lang); } catch (e) {}
+    }
   }
+
+  /* A link can name the language it must open in: ?lang=en / ?lang=ru (case
+     insensitive). It outranks the stored choice, and it is not stored itself — the
+     visitor's own preference has to stay what it was. */
+  var urlLang = null;
+  try {
+    var asked = (new URLSearchParams(window.location.search).get("lang") || "")
+      .trim()
+      .toLowerCase();
+    if (asked === "ru" || asked === "en") urlLang = asked;
+  } catch (e) {}
 
   var saved = null;
   try { saved = localStorage.getItem("resume-lang"); } catch (e) {}
-  applyLang(saved === "ru" || saved === "en" ? saved : "en");
+  applyLang(urlLang || (saved === "ru" || saved === "en" ? saved : "en"), false);
 
   for (var k = 0; k < langBtns.length; k++) {
     langBtns[k].addEventListener("click", function () {
-      applyLang(this.getAttribute("data-lang"));
+      var chosen = this.getAttribute("data-lang");
+      applyLang(chosen, true);
+      // the address bar now names the language, so the URL in it is the one worth
+      // sending to someone else
+      try {
+        var u = new URL(window.location.href);
+        u.searchParams.set("lang", chosen);
+        window.history.replaceState(null, "", u.pathname + u.search + u.hash);
+      } catch (e) {}
     });
   }
 
