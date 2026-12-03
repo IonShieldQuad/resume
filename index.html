@@ -10,11 +10,11 @@
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://ionshieldquad.github.io/resume/">
 <meta property="og:title" content="Lily Grinina — AI-first Developer · AI Agents &amp; Automation">
-<meta property="og:description" content="AI agents and automation, Python backend, applications and sites. 152 tests in an agent service, 75 in an automation dashboard. Remote only. Open to full-time or freelance.">
+<meta property="og:description" content="AI agents and automation, Python backend, applications and sites. 219 tests in a local AI archive, 152 in an agent service, 56 in a desktop tool; 46 UI themes on one token contract. Remote only. Open to full-time or freelance.">
 <meta property="og:image" content="https://ionshieldquad.github.io/resume/og-image.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Lily Grinina — AI-first Developer · AI Agents &amp; Automation">
-<meta name="twitter:description" content="AI agents and automation, Python backend, applications and sites. Remote only. Open to full-time or freelance.">
+<meta name="twitter:description" content="AI agents and automation, Python backend, applications and sites. MediaArchive, Attention Dashboard, 46 UI themes. Remote only. Open to full-time or freelance.">
 <meta name="twitter:image" content="https://ionshieldquad.github.io/resume/og-image.png?v=2">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -94,7 +94,7 @@
         <p><span class="hud-tag">OBJECTIVE</span> Remote work or freelance: AI agents and automation, Python backend, applications and sites. Ready to start now.</p>
       </div>
       <div class="highlight">
-        <p><span class="hud-tag">FACTS</span> 65 public repositories, 59 written by me, public history since 2017 · 152 tests in an agent service, 75 in an automation dashboard · 300+ users on a mod I still maintain · Arctic Code Vault Contributor · English C1–C2.</p>
+        <p><span class="hud-tag">FACTS</span> 65 public repositories, 59 written by me, public history since 2017 · 219 tests in a local archive, 152 in an agent service, 75 in an automation dashboard, 56 in a desktop tool · 46 UI themes on one token contract · 300+ users on a mod I still maintain · Arctic Code Vault Contributor · English C1–C2.</p>
       </div>
     </section>
 
@@ -121,7 +121,7 @@
       </div>
       <div class="sblock grow">
         <h3>Testing</h3>
-        <p><span class="mono">pytest</span> — 152 tests in the agent service, 75 in the automation dashboard, 75 in a client multi-account package, 17 in a landing project. Offline acceptance checklists — and <span class="mono">Playwright</span> when I need to check an interface myself instead of assuming it works.</p>
+        <p><span class="mono">pytest</span> — 219 tests in the local archive, 152 in the agent service, 75 in the automation dashboard, 56 in a desktop tool, 75 in a client multi-account package. Offline acceptance checklists — and <span class="mono">Playwright</span> when I need to check an interface myself instead of assuming it works.</p>
       </div>
       <div class="sblock grow">
         <h3>AI Agentic Tools</h3>
@@ -131,7 +131,7 @@
         <h3>Three things I build — with something to open for each</h3>
         <p><strong>AI agents and automation.</strong> A service that reads Telegram channels, filters by keywords, classifies messages with DeepSeek and prepares reply drafts, with a digest going out to a bot: FastAPI, Telethon, SQLite, 6 ADRs, 152 tests. Beside it, a local dashboard over a scheduled vacancy pipeline: 75 tests, 9 ADRs, run history and a health endpoint. Both are private code — happy to walk through either on a call.</p>
         <p><strong>Applications and websites.</strong> A landing page with a form, an SMTP email and a Telegram bot (Flask, 17 tests). A desktop noise generator shipped as a single portable exe. A portfolio site and a set of UI themes — all four open in a browser or download right now.</p>
-        <p><strong>Interfaces.</strong> Portal Lab, a playable game interface in plain JavaScript that carries its own decision log in-game — the interface, the game logic and the transparency of the choices are all visible at once.</p>
+        <p><strong>Interfaces and design.</strong> Portal Lab, a playable game interface in plain JavaScript that carries its own decision log in-game; and 46 UI themes on one token contract, each with a live lab — ported onto a Hermes Desktop skin, a VS Code theme and the desktop tools above.</p>
       </div>
     </section>
 
@@ -163,6 +163,24 @@
       <article class="proj">
         <header class="proj-head">
           <div>
+            <h3>MediaArchive — a local AI archive</h3>
+            <div class="proj-tags">
+              <span class="tag pet">PERSONAL PROJECT</span>
+              <span class="tag owner">SOLE DEVELOPER</span>
+              <span class="tag live">219 TESTS · 6 ADRs</span>
+              <span class="tag priv">CODE PRIVATE — WALKTHROUGH ON A CALL</span>
+            </div>
+          </div>
+        </header>
+        <div class="proj-body">
+          <div class="sblock"><h3>Stack</h3><div class="pills"><span>Python</span><span>FastAPI</span><span>SQLite FTS</span><span>DeepSeek</span><span>pywebview</span><span>PyInstaller</span></div></div>
+          <p>Paste a link or drop a file and get back a filed markdown note: the extracted text, a summary with quotes that can falsify it, and the reason it was kept. The notes <em>are</em> the archive and SQLite is a rebuildable index over them; every failure is a state (<code>needs_browser</code>, <code>needs_ocr</code>, <code>failed</code>, <code>partial</code>) instead of an exception. 219 pytest tests, six ADRs, an AI stage that meters its own token spend, and a portable single-file exe. Written as a specification first, and the acceptance run is recorded with real numbers.</p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <header class="proj-head">
+          <div>
             <h3>TG Aggregator — AI agent service</h3>
             <div class="proj-tags">
               <span class="tag pet">PERSONAL PROJECT</span>
@@ -175,6 +193,24 @@
         <div class="proj-body">
           <div class="sblock"><h3>Stack</h3><div class="pills"><span>Python</span><span>FastAPI</span><span>Telethon</span><span>SQLite</span><span>DeepSeek</span><span>pytest</span></div></div>
           <p>Reads Telegram channels and catches up on everything missed during downtime, filters by keywords, classifies each message with DeepSeek and prepares reply drafts that a human sends; a digest goes out through the team&rsquo;s bot. The architecture is fixed in 6 ADRs, with 152 pytest tests and an offline acceptance checklist of 17 checks. This is where my process is easiest to check: specification, decisions written down, implementation, verification.</p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <header class="proj-head">
+          <div>
+            <h3>Attention Dashboard — feed triage window</h3>
+            <div class="proj-tags">
+              <span class="tag pet">PERSONAL PROJECT</span>
+              <span class="tag owner">SOLE DEVELOPER</span>
+              <span class="tag live">56 TESTS</span>
+              <span class="tag priv">CODE PRIVATE — WALKTHROUGH ON A CALL</span>
+            </div>
+          </div>
+        </header>
+        <div class="proj-body">
+          <div class="sblock"><h3>Stack</h3><div class="pills"><span>Python</span><span>PySide6 / Qt</span><span>SQLite</span><span>yt-dlp</span><span>DeepSeek</span><span>pytest</span></div></div>
+          <p>A native window over 41 YouTube channels: every new video arrives as a queue row with a verdict — recap, watch or pass — a relevance score with its reason, and a few sentences of substance written from the transcript rather than the title. Ingest runs on Qt threads, thumbnails are cached locally, and a hand-set verdict stays authoritative instead of being overwritten by the next model pass. 56 tests run offscreen, so the logic is never hidden behind a display.</p>
         </div>
       </article>
 
@@ -251,25 +287,6 @@
       <article class="proj">
         <header class="proj-head">
           <div>
-            <h3>Simple Website Test — site turnkey</h3>
-            <div class="proj-tags">
-              <span class="tag pet">PERSONAL PROJECT</span>
-              <span class="tag owner">SOLE DEVELOPER</span>
-              <span class="tag live">17 TESTS</span>
-              <span class="tag priv">NOT DEPLOYED</span>
-            </div>
-          </div>
-          <a class="gh-link mono" href="https://github.com/IonShieldQuad/simple-website-test">//simple-website-test</a>
-        </header>
-        <div class="proj-body">
-          <div class="sblock"><h3>Stack</h3><div class="pills"><span>Python</span><span>Flask</span><span>SMTP</span><span>Telegram Bot API</span><span>pytest</span></div></div>
-          <p>A landing page with an application form: validation, an email sent over SMTP, and a Telegram bot that thanks the user. 17 pytest tests. The code is deploy-ready — Procfile, gunicorn, instructions for Render — but it is not deployed: hosting stayed an open decision, and it runs locally.</p>
-        </div>
-      </article>
-
-      <article class="proj">
-        <header class="proj-head">
-          <div>
             <h3>Rain Maker — desktop app, one exe</h3>
             <div class="proj-tags">
               <span class="tag pet">PERSONAL PROJECT</span>
@@ -288,18 +305,18 @@
       <article class="proj">
         <header class="proj-head">
           <div>
-            <h3>Portfolio site &amp; UI kits — two live sites</h3>
+            <h3>Lilythium — design system, 46 themes</h3>
             <div class="proj-tags">
               <span class="tag pet">PERSONAL PROJECT</span>
-              <span class="tag owner">SOLE DEVELOPER</span>
-              <span class="tag live">LIVE</span>
+              <span class="tag owner">DESIGNER &amp; IMPLEMENTER</span>
+              <span class="tag live">LIVE · 46 KITS</span>
             </div>
           </div>
-          <a class="gh-link mono" href="https://ionshieldquad.github.io/msbinarylily">//ionshieldquad.github.io/msbinarylily</a>
+          <a class="gh-link mono" href="https://ionshieldquad.github.io/design-kits">//ionshieldquad.github.io/design-kits</a>
         </header>
         <div class="proj-body">
-          <div class="sblock"><h3>Stack</h3><div class="pills"><span>HTML / CSS / JS, no frameworks</span><span>Python generator</span><span>design tokens</span><span>AGENTS.md</span></div></div>
-          <p>The portfolio site is hand-written static HTML, CSS and JS plus a Python generator that turns notes from my Obsidian vault into the manifest the site renders — writing content once and showing it, instead of copying text by hand (the decision is recorded as ADR-001). The <a href="https://ionshieldquad.github.io/design-kits">UI kits</a> are reusable themes — palette, typography, forms — each one a self-contained specification with a live component lab, written for people and for AI agents alike, which is why they carry an AGENTS.md. Both open right now.</p>
+          <div class="sblock"><h3>Stack</h3><div class="pills"><span>design tokens</span><span>CSS custom properties</span><span>DESIGN.md</span><span>Python build</span><span>Playwright</span><span>Qt QSS</span></div></div>
+          <p>A design system built as a specification: 46 themes over one 36-token contract, each a <code>DESIGN.md</code> with normative values plus a live component lab, so a person decides by looking and an agent reads exact values. A Python build generates every lab and export and fails on stale output; a headless Chromium pass renders every kit and fails on a missing token, a surviving placeholder or a webfont that never loaded — both gates run on CI. The language is then ported onto software I do not own: an installable Hermes Desktop skin, a VS Code colour theme, and the same kit imported into one tool and painted into another.</p>
         </div>
       </article>
 
@@ -318,24 +335,6 @@
         <div class="proj-body">
           <div class="sblock"><h3>Stack</h3><div class="pills"><span>Lua</span><span>Hyperspace</span><span>Aseprite</span><span>Photoshop</span></div></div>
           <p>An add-on for the game FTL: Multiverse that I wrote entirely on my own — 13 scripts and more than 10,000 lines of code, with 300+ players. The full cycle is mine: the idea, the code, the sprites and animations, the release, and support for the community afterwards. It is the longest-running thing I maintain.</p>
-        </div>
-      </article>
-
-      <article class="proj">
-        <header class="proj-head">
-          <div>
-            <h3>Horizon Chamber</h3>
-            <div class="proj-tags">
-              <span class="tag pet">PERSONAL PROJECT</span>
-              <span class="tag owner">SOLE DEVELOPER</span>
-              <span class="tag alpha">ALPHA</span>
-            </div>
-          </div>
-          <a class="gh-link mono" href="https://github.com/IonShieldQuad/horizon-chamber">//horizon-chamber</a>
-        </header>
-        <div class="proj-body">
-          <div class="sblock"><h3>Stack</h3><div class="pills"><span>Python</span><span>FastAPI</span><span>Uvicorn</span><span>Canvas</span><span>SQLite</span></div></div>
-          <p>A productivity app I am building for myself: a kanban board, a news feed, statistics and an emotion tracker in one workspace, plus two things I cared about — an AI assistant that reads my activity and acts as a coach, and a dynamic background with music to keep me in a focused state. Still alpha, but the core works.</p>
         </div>
       </article>
     </section>
@@ -444,7 +443,7 @@
         <p><span class="hud-tag">ЦЕЛЬ</span> Удалённая работа или фриланс: ИИ-агенты и автоматизация, backend на Python, приложения и сайты. Готова начать сейчас.</p>
       </div>
       <div class="highlight">
-        <p><span class="hud-tag">ФАКТЫ</span> 65 публичных репозиториев, 59 написаны мной, публичная история с 2017 года · 152 теста в агентном сервисе, 75 в дашборде автоматизации · 300+ пользователей у мода, который я до сих пор поддерживаю · Arctic Code Vault Contributor · английский C1–C2.</p>
+        <p><span class="hud-tag">ФАКТЫ</span> 65 публичных репозиториев, 59 написаны мной, публичная история с 2017 года · 219 тестов в локальном архиве, 152 в агентном сервисе, 75 в дашборде автоматизации, 56 в десктопном инструменте · 46 UI-тем на одном контракте токенов · 300+ пользователей у мода, который я до сих пор поддерживаю · Arctic Code Vault Contributor · английский C1–C2.</p>
       </div>
     </section>
 
@@ -471,7 +470,7 @@
       </div>
       <div class="sblock grow">
         <h3>Тестирование</h3>
-        <p><span class="mono">pytest</span> — 152 теста в агентном сервисе, 75 в дашборде автоматизации, 75 в клиентском пакете multi-account, 17 в проекте лендинга. Офлайн-чек-листы приёмки и <span class="mono">Playwright</span>, когда нужно проверить интерфейс самой, а не предполагать, что он работает.</p>
+        <p><span class="mono">pytest</span> — 219 тестов в локальном архиве, 152 в агентном сервисе, 75 в дашборде автоматизации, 56 в десктопном инструменте, 75 в клиентском пакете multi-account. Офлайн-чек-листы приёмки и <span class="mono">Playwright</span>, когда нужно проверить интерфейс самой, а не предполагать, что он работает.</p>
       </div>
       <div class="sblock grow">
         <h3>ИИ-инструменты кодинга</h3>
@@ -481,7 +480,7 @@
         <h3>Три направления — и что по каждому можно открыть</h3>
         <p><strong>ИИ-агенты и автоматизация.</strong> Сервис читает Telegram-каналы, фильтрует по ключевым словам, классифицирует сообщения через DeepSeek и готовит черновики ответов, а дайджест уходит ботом: FastAPI, Telethon, SQLite, 6 ADR, 152 теста. Рядом — локальный дашборд над пайплайном сбора вакансий по расписанию: 75 тестов, 9 ADR, история прогонов и health-эндпоинт. Оба — закрытый код, любой разберу на созвоне.</p>
         <p><strong>Приложения и сайты.</strong> Лендинг с формой, письмом по SMTP и Telegram-ботом (Flask, 17 тестов). Десктопный генератор шума дождя — одним портативным exe. Портфолио-сайт и набор UI-тем: всё это открывается в браузере или скачивается прямо сейчас.</p>
-        <p><strong>Интерфейсы.</strong> Portal Lab — играбельный игровой интерфейс на чистом JavaScript со встроенным журналом решений: интерфейс, игровая логика и прозрачность выбора видны одновременно.</p>
+        <p><strong>Интерфейсы и дизайн.</strong> Portal Lab — играбельный игровой интерфейс на чистом JavaScript со встроенным журналом решений; и 46 UI-тем на одном контракте токенов, у каждой живая лаборатория, — перенесены в скин Hermes Desktop, тему VS Code и десктопные инструменты выше.</p>
       </div>
     </section>
 
@@ -513,6 +512,24 @@
       <article class="proj">
         <header class="proj-head">
           <div>
+            <h3>MediaArchive — локальный ИИ-архив</h3>
+            <div class="proj-tags">
+              <span class="tag pet">ЛИЧНЫЙ ПРОЕКТ</span>
+              <span class="tag owner">ЕДИНСТВЕННЫЙ РАЗРАБОТЧИК</span>
+              <span class="tag live">219 ТЕСТОВ · 6 ADR</span>
+              <span class="tag priv">КОД ЗАКРЫТ — РАЗБЕРУ НА СОЗВОНЕ</span>
+            </div>
+          </div>
+        </header>
+        <div class="proj-body">
+          <div class="sblock"><h3>Стек</h3><div class="pills"><span>Python</span><span>FastAPI</span><span>SQLite FTS</span><span>DeepSeek</span><span>pywebview</span><span>PyInstaller</span></div></div>
+          <p>Вставляешь ссылку или кидаешь файл — на выходе разобранная markdown-заметка: вытащенный текст, конспект с цитатами, по которым его можно опровергнуть, и причина, почему это сохранили. Заметки <em>и есть</em> архив, а SQLite — пересобираемый индекс над ними; каждая ошибка это состояние (<code>needs_browser</code>, <code>needs_ocr</code>, <code>failed</code>, <code>partial</code>), а не исключение. 219 pytest-тестов, шесть ADR, ИИ-этап сам считает расход токенов, сборка — портативный exe одним файлом. Сначала спецификация, потом код; приёмочный прогон записан с реальными числами.</p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <header class="proj-head">
+          <div>
             <h3>TG Aggregator — агентный сервис</h3>
             <div class="proj-tags">
               <span class="tag pet">ЛИЧНЫЙ ПРОЕКТ</span>
@@ -525,6 +542,24 @@
         <div class="proj-body">
           <div class="sblock"><h3>Стек</h3><div class="pills"><span>Python</span><span>FastAPI</span><span>Telethon</span><span>SQLite</span><span>DeepSeek</span><span>pytest</span></div></div>
           <p>Читает Telegram-каналы и догоняет пропущенное после простоя, фильтрует по ключевым словам, классифицирует сообщения через DeepSeek и готовит черновики ответов, которые отправляет человек; дайджест уходит ботом. Архитектура зафиксирована в 6 ADR, 152 pytest-теста и офлайн-чек-лист приёмки на 17 проверок. Здесь мой процесс проще всего проверить: ТЗ, зафиксированные решения, реализация, проверка.</p>
+        </div>
+      </article>
+
+      <article class="proj">
+        <header class="proj-head">
+          <div>
+            <h3>Attention Dashboard — окно сортировки ленты</h3>
+            <div class="proj-tags">
+              <span class="tag pet">ЛИЧНЫЙ ПРОЕКТ</span>
+              <span class="tag owner">ЕДИНСТВЕННЫЙ РАЗРАБОТЧИК</span>
+              <span class="tag live">56 ТЕСТОВ</span>
+              <span class="tag priv">КОД ЗАКРЫТ — РАЗБЕРУ НА СОЗВОНЕ</span>
+            </div>
+          </div>
+        </header>
+        <div class="proj-body">
+          <div class="sblock"><h3>Стек</h3><div class="pills"><span>Python</span><span>PySide6 / Qt</span><span>SQLite</span><span>yt-dlp</span><span>DeepSeek</span><span>pytest</span></div></div>
+          <p>Нативное окно поверх 41 YouTube-канала: каждое новое видео приходит строкой очереди с вердиктом — recap, watch или pass, — оценкой релевантности с обоснованием и парой предложений по существу, написанных по транскрипту, а не по заголовку. Сбор идёт в потоках Qt, превью кешируются локально, а вердикт, выставленный рукой, остаётся главным — следующий проход модели его не перезапишет. 56 тестов идут offscreen: логика не прячется за дисплеем.</p>
         </div>
       </article>
 
@@ -601,25 +636,6 @@
       <article class="proj">
         <header class="proj-head">
           <div>
-            <h3>Simple Website Test — сайт под ключ</h3>
-            <div class="proj-tags">
-              <span class="tag pet">ЛИЧНЫЙ ПРОЕКТ</span>
-              <span class="tag owner">ЕДИНСТВЕННЫЙ РАЗРАБОТЧИК</span>
-              <span class="tag live">17 ТЕСТОВ</span>
-              <span class="tag priv">НЕ ЗАДЕПЛОЕН</span>
-            </div>
-          </div>
-          <a class="gh-link mono" href="https://github.com/IonShieldQuad/simple-website-test">//simple-website-test</a>
-        </header>
-        <div class="proj-body">
-          <div class="sblock"><h3>Стек</h3><div class="pills"><span>Python</span><span>Flask</span><span>SMTP</span><span>Telegram Bot API</span><span>pytest</span></div></div>
-          <p>Лендинг с формой заявки: валидация, письмо по SMTP и Telegram-бот, который благодарит пользователя. 17 pytest-тестов. Код деплой-готов — Procfile, gunicorn, инструкция под Render — но не задеплоен: хостинг остался открытым решением, работает локально.</p>
-        </div>
-      </article>
-
-      <article class="proj">
-        <header class="proj-head">
-          <div>
             <h3>Rain Maker — десктоп одним exe</h3>
             <div class="proj-tags">
               <span class="tag pet">ЛИЧНЫЙ ПРОЕКТ</span>
@@ -638,18 +654,18 @@
       <article class="proj">
         <header class="proj-head">
           <div>
-            <h3>Портфолио-сайт и UI-темы — два живых сайта</h3>
+            <h3>Lilythium — дизайн-система, 46 тем</h3>
             <div class="proj-tags">
               <span class="tag pet">ЛИЧНЫЙ ПРОЕКТ</span>
-              <span class="tag owner">ЕДИНСТВЕННЫЙ РАЗРАБОТЧИК</span>
-              <span class="tag live">ЖИВЫЕ</span>
+              <span class="tag owner">ДИЗАЙНЕР И РЕАЛИЗАЦИЯ</span>
+              <span class="tag live">ЖИВОЕ · 46 КИТОВ</span>
             </div>
           </div>
-          <a class="gh-link mono" href="https://ionshieldquad.github.io/msbinarylily">//ionshieldquad.github.io/msbinarylily</a>
+          <a class="gh-link mono" href="https://ionshieldquad.github.io/design-kits">//ionshieldquad.github.io/design-kits</a>
         </header>
         <div class="proj-body">
-          <div class="sblock"><h3>Стек</h3><div class="pills"><span>HTML / CSS / JS без фреймворков</span><span>python-генератор</span><span>дизайн-токены</span><span>AGENTS.md</span></div></div>
-          <p>Портфолио-сайт — статика на чистом HTML, CSS и JS плюс python-генератор, который переводит заметки из Obsidian в манифест, который рендерит сайт: контент пишется один раз и показывается, а не копируется руками (решение зафиксировано в ADR-001). <a href="https://ionshieldquad.github.io/design-kits">UI-темы</a> — набор переиспользуемых тем: палитра, типографика, формы; каждая самодостаточная спецификация с живой лабораторией компонентов, рассчитанная и на людей, и на ИИ-агентов, поэтому и есть AGENTS.md. Оба открываются прямо сейчас.</p>
+          <div class="sblock"><h3>Стек</h3><div class="pills"><span>дизайн-токены</span><span>CSS-переменные</span><span>DESIGN.md</span><span>сборка на Python</span><span>Playwright</span><span>Qt QSS</span></div></div>
+          <p>Дизайн-система как спецификация: 46 тем на одном контракте из 36 токенов, каждая — <code>DESIGN.md</code> с нормативными значениями и живая лаборатория компонентов: человек решает, посмотрев, агент читает точные значения. Сборочный скрипт генерирует все лаборатории и экспорты и падает на устаревшем выводе; headless-проверка в Chromium рендерит каждый кит и падает на отсутствующем токене, выжившем плейсхолдере или незагрузившемся шрифте — оба гейта в CI. Дальше язык перенесён на чужой софт: устанавливаемый скин Hermes Desktop, цветовая тема VS Code и тот же кит — импортированный в один инструмент и нарисованный во втором.</p>
         </div>
       </article>
 
@@ -668,24 +684,6 @@
         <div class="proj-body">
           <div class="sblock"><h3>Стек</h3><div class="pills"><span>Lua</span><span>Hyperspace</span><span>Aseprite</span><span>Photoshop</span></div></div>
           <p>Аддон для игры FTL: Multiverse, написанный полностью самостоятельно, — 13 скриптов и более 10 000 строк кода, 300+ игроков. Полный цикл мой: идея, код, спрайты и анимации, релиз и поддержка сообщества после него. Самая долгая вещь, которую я поддерживаю.</p>
-        </div>
-      </article>
-
-      <article class="proj">
-        <header class="proj-head">
-          <div>
-            <h3>Horizon Chamber</h3>
-            <div class="proj-tags">
-              <span class="tag pet">ЛИЧНЫЙ ПРОЕКТ</span>
-              <span class="tag owner">ЕДИНСТВЕННЫЙ РАЗРАБОТЧИК</span>
-              <span class="tag alpha">АЛЬФА</span>
-            </div>
-          </div>
-          <a class="gh-link mono" href="https://github.com/IonShieldQuad/horizon-chamber">//horizon-chamber</a>
-        </header>
-        <div class="proj-body">
-          <div class="sblock"><h3>Стек</h3><div class="pills"><span>Python</span><span>FastAPI</span><span>Uvicorn</span><span>Canvas</span><span>SQLite</span></div></div>
-          <p>Программа для продуктивности, которую разрабатываю для себя: канбан-доска, фид новостей, статистика и трекер эмоций в одном месте, плюс две вещи, которые были важны — ИИ-помощник, читающий мою активность и работающий как наставник, и динамический фон с музыкой для фокусированного состояния. Пока альфа, но базовая часть работает.</p>
         </div>
       </article>
     </section>
